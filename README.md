@@ -2,7 +2,7 @@
 
 English · [简体中文](README.zh-CN.md)　|　[Website](https://kaynex.club/) · [Releases](https://github.com/HuanyeK/KAYNEX-MOD-SDK/releases) · [Loader](https://github.com/HuanyeK/KAYNEX-MOD-Loader) · [Studio](https://github.com/HuanyeK/KAYNEX-MOD-Studio)
 
-**Developer preview** · Review the [C interface](include/kaynex_asset_sdk.h) and check your 3D import settings with [marker.obj](examples/marker.obj).
+**[Download Studio File SDK 3.0](https://github.com/HuanyeK/KAYNEX-MOD-SDK/releases/tag/file-sdk-3.0)** · Windows x64 and .NET Framework 4.8. Extract the ZIP, run `ReadScene.exe` and select a Studio export directory to check model size, collision count, SHA-256 and optional map coordinates.
 
 ## Check your import
 
@@ -10,7 +10,7 @@ The marker is a square pyramid. Its base spans two meters on each side. Its apex
 
 ## Interface scope
 
-The header contains eight C function declarations for type checking on Windows x64. This preview has no link library, runtime, native compiler or game assets. It cannot load a model into a game on its own.
+Reference `Kaynex.StudioAssets.dll` and follow the [C# example](examples/ReadScene.cs) to read exports. The separate [C header](include/kaynex_asset_sdk.h) is for type checking only. The file SDK does not implement its eight runtime functions or launch a game.
 
 KAYNEX is an independent community project, unaffiliated with Rockstar Games or Take-Two Interactive.
 
